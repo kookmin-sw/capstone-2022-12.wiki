@@ -1,2 +1,2 @@
 ### ERD
-![capstone_erd_diagram](https://user-images.githubusercontent.com/28581473/155442279-1d8c4bfa-bd10-427f-bae8-2d414f65a4a6.png)
+![image](https://user-images.githubusercontent.com/28581473/155443286-33b058db-0630-4e96-8cb7-84e1f365b4f3.png)
